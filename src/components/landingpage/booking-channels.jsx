@@ -41,9 +41,6 @@ export default function BookingChannels({ onOpenDemo, onEarlyAccess, onBookSetup
         <section id="booking-experience" className="relative py-16 md:py-24 bg-white">
             <div className="max-w-7xl mx-auto px-4">
                 <div className="max-w-3xl mx-auto text-center mb-12 md:mb-16">
-                    <p className="inline-flex items-center px-3 py-1.5 rounded-full text-xs font-medium bg-gradient-to-r from-indigo-600/10 to-emerald-500/10 border border-indigo-600/20 text-graphite mb-4">
-                        Three ways guests can book
-                    </p>
                     <h2 className="text-3xl md:text-4xl font-semibold text-graphite">
                         Preview the AI booking experience
                     </h2>
