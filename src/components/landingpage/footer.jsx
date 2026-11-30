@@ -58,7 +58,7 @@ export default function Footer() {
                         <h4 className="text-sm font-semibold text-white/80 uppercase tracking-wider">Product</h4>
                         <ul className="space-y-2.5">
                             <li><span className="text-sm text-white/50 hover:text-white transition-colors cursor-pointer">Phone Agent</span></li>
-                            <li><span className="text-sm text-white/50 hover:text-white transition-colors cursor-pointer">WhatsApp Bot</span></li>
+                            <li><a href="/whatsapp-setup" className="text-sm text-white/50 hover:text-white transition-colors">Connect WhatsApp</a></li>
                             <li><span className="text-sm text-white/50 hover:text-white transition-colors cursor-pointer">Smart Scheduling</span></li>
                             <li><span className="text-sm text-white/50 hover:text-white transition-colors cursor-pointer">Analytics</span></li>
                         </ul>
